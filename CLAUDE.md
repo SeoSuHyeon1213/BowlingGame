@@ -22,7 +22,7 @@
 | `Assets/Scenes/` | 게임 씬 (`BowlingScene` 메인) | Unity Editor에서 편집 |
 | `Assets/Settings/`, `Assets/XR/`, `ProjectSettings/` | URP·XR·프로젝트 설정 | Editor를 통해 변경, 직접 텍스트 편집 지양 |
 | `Assets/Bowling Club/`, `Assets/Sketchfab For Unity/`, `Assets/The combat collection STARTER/`, `Assets/Suggo Creations/` (RETROWAVE SKIES Lite), `Assets/JMO Assets/` (Cartoon FX Remaster Free, 2026-10-23 임포트, `BowlingEffects` 이펙트 프리팹 출처) | 외부 에셋 | 외부 관리 — 직접 수정 금지 |
-| `Assets/ThirdParty/Neon/` | 네온 UI 에셋: Cyan Neon UI Pack(Uryon Games, 재배포 금지 라이선스), Pixel Art Neon Sign Pack(CC0), SVGRepo 볼링 아이콘(핀/공 SVG는 틴트용으로 흰색으로 변경함) | 외부 에셋 — 라이선스 확인 후 사용 |
+| `Assets/ThirdParty/Neon/` | 네온 UI 에셋: Cyan Neon UI Pack(Uryon Games, 재배포 금지 라이선스), Pixel Art Neon Sign Pack(CC0), SVGRepo 볼링 아이콘(핀/공 SVG는 틴트용으로 흰색으로 변경함) | 외부 에셋 — `.gitignore` 대상(2026-10-21). 새 PC에서는 직접 받아 같은 경로에 넣어야 하며, GUID가 달라지면 씬의 버튼 이미지·폰트(`NeonSans_Font_084`) 연결을 다시 해야 한다 |
 | `Assets/Samples/`, `Assets/XRI/`, `Assets/VRTemplateAssets/`, `Assets/CompositionLayers/`, `Assets/TextMesh Pro/` | 패키지 샘플/템플릿/임포트 리소스 | 외부 관리 — 필요 시 복사 후 수정 |
 | `Assets/Libraries/`, `Assets/Resources/` | 용도 미확인 | 편집 전 내용 확인 |
 | `ForBuild_BackUpThisFolder_ButDontShipItWithYourGame/` | IL2CPP 빌드 산출물(il2cppOutput 등). Git에 추적되고 있음 | 생성 파일 — 직접 수정 금지 |
@@ -79,7 +79,7 @@
 - `ForBuild_BackUpThisFolder_ButDontShipItWithYourGame/`가 Git에 추적되고 있다. 의도된 것인지 확인 전까지는 그대로 둔다.
 - 주 대상 기기(Meta Quest / Android XR)는 설정상 둘 다 가능하며 확정되지 않았다.
 - `Assets/Sprites/53412876-bowling-score-sheet-...jpg`(점수판 Canvas에 사용 중)는 123RF 워터마크가 있는 스톡 미리보기 이미지다(2026-10-21 확인). 라이선스 없이 배포 빌드에 포함하면 안 된다. 교체 여부는 사용자 결정 사항.
-- `Assets/ThirdParty/Neon/PackCyanBlue`는 "as-is 재배포·타 사이트 업로드 금지" 라이선스다. GitHub 원격(`origin`)이 공개 저장소라면 커밋 전에 확인이 필요하다.
+- `Assets/ThirdParty/Neon/PackCyanBlue`는 "as-is 재배포·타 사이트 업로드 금지" 라이선스다. 그래서 `Assets/ThirdParty/`는 `.gitignore`에 넣어 커밋하지 않는다.
 
 ## 완료 보고
 - 실제 변경 사항과 수행한 검증을 간단히 설명한다.

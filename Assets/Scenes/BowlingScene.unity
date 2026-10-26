@@ -119,6 +119,37 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &3724960
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3724961}
+  m_Layer: 0
+  m_Name: Ball Return Point
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3724961
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3724960}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -18.349, y: 1.8479999, z: -22.442}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &7747708
 GameObject:
   m_ObjectHideFlags: 0
@@ -402,7 +433,7 @@ Canvas:
   m_GameObject: {fileID: 37801313}
   m_Enabled: 1
   serializedVersion: 3
-  m_RenderMode: 0
+  m_RenderMode: 2
   m_Camera: {fileID: 1148321592}
   m_PlaneDistance: 100
   m_PixelPerfect: 0
@@ -424,9 +455,9 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 37801313}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0, y: 0, z: 0}
+  m_LocalRotation: {x: 0, y: 0.7193398, z: 0, w: 0.6946584}
+  m_LocalPosition: {x: 0, y: 0, z: -19.78035}
+  m_LocalScale: {x: 0.00062500004, y: 0.00062500004, z: 0.00062500004}
   m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 859923125}
@@ -438,9 +469,9 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
-  m_Pivot: {x: 0, y: 0}
+  m_AnchoredPosition: {x: -18.260914, y: 2.7744398}
+  m_SizeDelta: {x: 1920, y: 1080}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &110865490
 GameObject:
   m_ObjectHideFlags: 0
@@ -453,6 +484,7 @@ GameObject:
   - component: {fileID: 110865493}
   - component: {fileID: 110865492}
   - component: {fileID: 110865491}
+  - component: {fileID: 110865495}
   m_Layer: 0
   m_Name: Cube
   m_TagString: Untagged
@@ -553,6 +585,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &110865495
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 110865490}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f67b5e74037750344b97d00b04683dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BallReturnZone
 --- !u!1 &120292380
 GameObject:
   m_ObjectHideFlags: 0
@@ -1206,6 +1250,7 @@ GameObject:
   - component: {fileID: 283407531}
   - component: {fileID: 283407530}
   - component: {fileID: 283407536}
+  - component: {fileID: 283407537}
   m_Layer: 0
   m_Name: Ball (1)
   m_TagString: Untagged
@@ -1476,6 +1521,22 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit.Samples.StarterAssets::UnityEngine.XR.Interaction.Toolkit.Samples.StarterAssets.RotationAxisLockGrabTransformer
   m_PermittedRotationAxis: 7
+--- !u!114 &283407537
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 283407529}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 779a43e9e6e8d92428e514821c97658d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BowlingBall
+  returnPoint: {fileID: 2089796401}
+  returnVelocity: {x: 0, y: 0, z: 0}
+  returnDelay: 0
+  minThrowSpeed: 0.5
 --- !u!1 &323954268
 GameObject:
   m_ObjectHideFlags: 0
@@ -1666,6 +1727,8 @@ GameObject:
   m_Component:
   - component: {fileID: 355840935}
   - component: {fileID: 355840934}
+  - component: {fileID: 355840937}
+  - component: {fileID: 355840936}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -1685,8 +1748,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 929a949ca4716491086badf5d518a7e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
-  pinSetter: {fileID: 0}
-  ball: {fileID: 0}
+  pinSetter: {fileID: 1650485469}
+  ball: {fileID: 1267897711}
   scoreText: {fileID: 1360404691}
   scoreBoardText: {fileID: 0}
   statusText: {fileID: 0}
@@ -1711,6 +1774,73 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &355840936
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 355840933}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 42c316f663490e24caedfe0b05789090, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BowlingEffects
+  strikeEffect: {fileID: 8791802859087666345, guid: ae07f2a45f14a82428409cfe410e6002, type: 3}
+  spareEffect: {fileID: 2883797502249945402, guid: 1e54877675f6e4a46ad7ca7c4d7a5bf6, type: 3}
+  pinHitEffect: {fileID: 5880797563127281583, guid: 265d3a5ba69981a4698ceabcedf368b0, type: 3}
+  resultEffectHeight: 0.6
+  pinHitCooldown: 0.3
+  maxEffectLifetime: 5
+--- !u!114 &355840937
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 355840933}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f5d9e3ab3fecd24eb4278401307710b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PauseMenu
+  pausePanel: {fileID: 37801313}
+  playerHead: {fileID: 0}
+  panelDistance: 1.5
+  panelHeightOffset: -0.1
+  pauseAction:
+    m_UseReference: 0
+    m_Action:
+      m_Name: Pause
+      m_Type: 1
+      m_ExpectedControlType: 
+      m_Id: f12e789b-ed5c-4ecd-a92f-9de479052b61
+      m_Processors: 
+      m_Interactions: 
+      m_SingletonActionBindings:
+      - m_Name: 
+        m_Id: 6b41325e-6d27-4c53-b496-e9076a9f7163
+        m_Path: <XRController>{LeftHand}/{MenuButton}
+        m_Interactions: 
+        m_Processors: 
+        m_Groups: 
+        m_Action: Pause
+        m_Flags: 0
+      m_Flags: 0
+      m_Priority: 0
+    m_Reference: {fileID: 0}
+  resumeButton: {fileID: 120292382}
+  quitButton: {fileID: 1295129508}
+  muteButton: {fileID: 1796390627}
+  muteToggle: {fileID: 0}
+  muteIcon: {fileID: 1796390625}
+  soundOnSprite: {fileID: 21300000, guid: 04f5efa2b9cb4a847a9a5159e10b0962, type: 3}
+  soundOffSprite: {fileID: 21300000, guid: 93756e8ae7abb33428d322d3b48a0698, type: 3}
+  muteLabel: {fileID: 0}
+  soundOnText: Sound On
+  soundOffText: Sound Off
+  volumeSlider: {fileID: 360659027}
+  quitSceneName: 
 --- !u!1 &360659025
 GameObject:
   m_ObjectHideFlags: 0
@@ -3363,6 +3493,7 @@ GameObject:
   - component: {fileID: 1104747352}
   - component: {fileID: 1104747354}
   - component: {fileID: 1104747353}
+  - component: {fileID: 1104747355}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -3489,6 +3620,27 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1104747351}
   m_CullTransparentMesh: 1
+--- !u!114 &1104747355
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1104747351}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d116b450e91684c41958a2f2a8f8b769, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NeonFlicker
+  useCurrentColor: 1
+  neonColor: {r: 0, g: 0.94, b: 1, a: 1}
+  pulseSpeed: 0.8
+  pulseAmount: 0.12
+  flickersPerSecond: 0.15
+  flickerDimLevel: 0.2
+  flickerDuration: {x: 0.04, y: 0.12}
+  maxBurst: 3
+  useUnscaledTime: 1
 --- !u!1001 &1148321591
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3841,6 +3993,7 @@ GameObject:
   - component: {fileID: 1267897705}
   - component: {fileID: 1267897704}
   - component: {fileID: 1267897710}
+  - component: {fileID: 1267897711}
   m_Layer: 0
   m_Name: Ball
   m_TagString: Untagged
@@ -4111,6 +4264,22 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit.Samples.StarterAssets::UnityEngine.XR.Interaction.Toolkit.Samples.StarterAssets.RotationAxisLockGrabTransformer
   m_PermittedRotationAxis: -1
+--- !u!114 &1267897711
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1267897703}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 779a43e9e6e8d92428e514821c97658d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BowlingBall
+  returnPoint: {fileID: 3724961}
+  returnVelocity: {x: 0, y: 0, z: 0}
+  returnDelay: 0
+  minThrowSpeed: 0.5
 --- !u!1 &1287128353
 GameObject:
   m_ObjectHideFlags: 0
@@ -6272,7 +6441,7 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
@@ -6888,6 +7057,7 @@ GameObject:
   - component: {fileID: 1796390624}
   - component: {fileID: 1796390626}
   - component: {fileID: 1796390625}
+  - component: {fileID: 1796390627}
   m_Layer: 5
   m_Name: Button
   m_TagString: Untagged
@@ -6953,6 +7123,50 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1796390623}
   m_CullTransparentMesh: 1
+--- !u!114 &1796390627
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1796390623}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 1
+  m_Colors:
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
+    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 1796390625}
+  m_OnClick:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &1825367044
 GameObject:
   m_ObjectHideFlags: 0
@@ -7176,6 +7390,7 @@ GameObject:
   - component: {fileID: 1862089026}
   - component: {fileID: 1862089025}
   - component: {fileID: 1862089024}
+  - component: {fileID: 1862089027}
   m_Layer: 0
   m_Name: Cube (2)
   m_TagString: Untagged
@@ -7276,6 +7491,18 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1862089022}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1862089027
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1862089022}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f67b5e74037750344b97d00b04683dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BallReturnZone
 --- !u!1 &1909795663
 GameObject:
   m_ObjectHideFlags: 0
@@ -7854,7 +8081,7 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
@@ -8385,6 +8612,37 @@ MonoBehaviour:
   m_MinAngleAllowed: 0.1
   m_MaxAngleAllowed: 5
   m_TimeUntilThresholdReachesMaxAngle: 3
+--- !u!1 &2089796400
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2089796401}
+  m_Layer: 0
+  m_Name: Ball (1) Return Point
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2089796401
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2089796400}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -18.349, y: 1.8479999, z: -18.894}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2103812297
 GameObject:
   m_ObjectHideFlags: 0
@@ -9207,3 +9465,5 @@ SceneRoots:
   - {fileID: 1363783788}
   - {fileID: 110865494}
   - {fileID: 1862089023}
+  - {fileID: 3724961}
+  - {fileID: 2089796401}
